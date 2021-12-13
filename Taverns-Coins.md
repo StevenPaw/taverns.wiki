@@ -22,18 +22,18 @@ You can also convert a full coin into a half coin by just putting it in the craf
 
 ## Real-World Value for Ingame-Coins
 
-# Netherite
+### Netherite
 Netherite Coin - 200$
 Half Netherite Coin - 100$
 
-# Gold
+### Gold
 Gold Coin - 50$
 Half Gold Coin - 25$
 
-# Silver
+### Silver
 Silver Coin - 10$
 Half Silver Coin - 5$
 
-# Copper
+### Copper
 Copper Coin - 2$
 Half Copper Coin - 1$
