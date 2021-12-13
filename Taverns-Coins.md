@@ -7,9 +7,9 @@ Start by making raw coins from one of these Materials:
 * Silver (added by Taverns or one of the other mods that use the silver_ingots-itemtag)
 * Copper
 
-If you put 4 ingots in a square in the crafting table you get one whole raw coin of the used material.
+If you put 4 ingots in a square in the crafting table you get a whole raw coin of the used material.
 
-If you put 2 ingots above each other in the crafting table you get a half raw coin of the used material.
+If you put 2 ingots above each other in the crafting table you get half a raw coin of the used material.
 
 After you crafted them, you can burn them to make them to final coins. Just put them in a regular furnace. The finishing is quite time consuming, so have some patience and enough burning fuel at hand when finishing coins.
 
