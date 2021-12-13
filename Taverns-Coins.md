@@ -15,7 +15,7 @@ After you crafted them, you can burn them to make them to final coins. Just put 
 
 Profit!
 
-##Converting Half to full coins and vice-versa
+## Converting Half to full coins and vice-versa
 You can convert half coins into full coins by putting two half coins of the same material next to each other in the crafting table.
 
 You can also convert a full coin into a half coin by just putting it in the crafting table.
